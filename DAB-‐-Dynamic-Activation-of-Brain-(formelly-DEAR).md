@@ -1,6 +1,6 @@
 ******This page aims to explain the downsides and pros of this mechanism in addition to the comments in the `pufferfish.yml` file******
 
-*****For a TLDR scroll down the page, however it's best you read all of this*****
+*****For a TL;DR scroll down the page, however it's best you read all of this*****
 
 #### Quick FAQ
 
@@ -54,7 +54,7 @@
 > [!TIP]
 > That's mainly because of the divergences mentioned above and some other quirks which i didn't mention but mainly related to the ticks being skipped since with a game based purely on ticks many bad things can happen once you skip some of them especially with the bukkit/paper api which *expects* all ticks to happen as they should happen.
 
-- #### TLDR for those who don't read?
+- #### TL;DR for those who don't read?
 > [!WARNING]
 > DAB is a system which allows to squeeze out extra performance from otherwise heavy entities but one that comes with its own sets of downsides which might be unacceptable by technical players and break things if you have plugins that expect mob ticks to happen regularly.
 > It's simply a tradeoff between extra performance and breaking vanilla vs less performance but everything works as expected;
