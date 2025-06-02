@@ -20,7 +20,7 @@
 > [!TIP]
 > Unfortunately the original project did not provide them in their wiki but there are many benchmarks available online and you can see dab's benefits yourself! Just run `/spark --profiler start` and see the profiler upload
 
-- #### So should i enable it or disable it?
+- #### So should i enable it or keep it disabled?
 
 > [!TIP]
 > This is a tricky question since it all depends on your server, plugins and playerbase. You're alone on this decision unfortunately but one thing i can advise you to do is just test. If you don't have plugins which depend on mob mechanics every tick nor a technical playerbase then you can have *probably* have it enabled; but once again it depends on so many factors that i can't tell you what would be the best thing
