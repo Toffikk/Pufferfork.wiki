@@ -1,1 +1,0 @@
-This option can be used to prevent players from editing books on your server. This may be desirable because books are commonly the cause of exploits including duplication bugs and crashes. If this option is set to `false`, it can be overridden on a per-player basis by setting the `pufferfish.usebooks` permission.
