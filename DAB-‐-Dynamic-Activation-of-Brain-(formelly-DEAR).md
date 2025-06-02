@@ -1,4 +1,5 @@
-### This page aims to explain the downsides and pros of this mechanism in addition to the comments in the `pufferfish.yml` file
+******This page aims to explain the downsides and pros of this mechanism in addition to the comments in the `pufferfish.yml` file******
+
 *****For a TLDR scroll down the page, however it's best you read all of this*****
 
 #### Quick FAQ
