@@ -1,4 +1,4 @@
-## This page serves as a documentation of currently available system properties / startup flags added by Pufferfork
+***This page serves as a documentation of currently available system properties / startup flags added by Pufferfork***
 
 ### System properties
 
