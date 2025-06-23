@@ -2,6 +2,8 @@
 
 Originally it was a project that aimed to be pr'd in the future to its upstream (Pufferfish), however it having been declined by kevin multiple times because of the fact he wanted to do the update by himself and as of now (23.06) he still hasn't done it this project grew to be a continuation of Pufferfish's legacy along with some other projects.
 
+***This project is not developed/endorsed by Pufferfish Host. This is a community-driven unofficial continuation of Pufferfish***
+
 Currently this project while building on top of the pufferfish original code, is removing a lot of its technical debt and improving it based on the newest practices and changes while still striving to be in line with the original pufferfish.
 
 ### Some of the notable changes to the project:
